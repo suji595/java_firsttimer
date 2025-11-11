@@ -1,0 +1,17 @@
+﻿# Compiled class files
+*.class
+
+# IDE files
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+
+# Build directories
+target/
+bin/
+out/
+
+# Logs
+*.log
